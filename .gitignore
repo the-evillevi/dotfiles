@@ -20,6 +20,12 @@
 # Logs
 *.log
 
+# Raycast installed extensions and app state (synced by Raycast itself)
+.config/raycast/
+
+# cagent first-run marker and per-machine user id
+.config/cagent/
+
 # Neovim
 .nvimlog
 .config/nvim/.nvimlog
