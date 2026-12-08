@@ -161,3 +161,4 @@ if command -v brew >/dev/null; then
 
   unset brew_prefix
 fi
+export PATH="$HOME/.local/bin:$PATH"
