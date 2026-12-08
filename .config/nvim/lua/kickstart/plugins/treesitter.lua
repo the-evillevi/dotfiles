@@ -35,6 +35,10 @@ return { -- Highlight, edit, and navigate code
     }
     require('nvim-treesitter').install(parsers)
 
+    -- Lets injection queries strip indentation, e.g. Markdown in Python
+    -- docstrings (see after/queries/python/injections.scm)
+    require('config.treesitter-dedent').setup()
+
     ---@param buf integer
     ---@param language string
     local function treesitter_try_attach(buf, language)
